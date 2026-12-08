@@ -4,7 +4,7 @@ Groups online-retail customers by buying behaviour using **RFM analysis, K-Means
 
 Tech4Youth ML/AI Engineering Track, Capstone Project 3 (Unsupervised Machine Learning).
 
-**Live dashboard:** _add your Streamlit link here_
+**Live dashboard:** _https://customer-segmentation-spvib896ym8ix4fuabb8cd.streamlit.app/_
 
 ## The problem
 A retailer that treats every customer the same wastes marketing spend on people who will not return and under-rewards its best customers. This project discovers natural customer groups, with no predefined labels, so each group can be handled differently.
