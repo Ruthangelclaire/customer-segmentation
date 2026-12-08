@@ -1,0 +1,77 @@
+{
+  "cleaning": {
+    "raw_rows": 541909,
+    "after_missing_customer_id": 406829,
+    "after_duplicates": 401604,
+    "after_cancellations": 392732,
+    "after_invalid_qty_price": 392692,
+    "after_non_product_codes": 391150
+  },
+  "customers": 4334,
+  "k_chosen": 4,
+  "silhouette_by_k": {
+    "2": 0.4343,
+    "3": 0.3421,
+    "4": 0.3374,
+    "5": 0.3157,
+    "6": 0.3136,
+    "7": 0.3089,
+    "8": 0.2998,
+    "9": 0.2788,
+    "10": 0.2771
+  },
+  "inertia_by_k": {
+    "2": 6481.3,
+    "3": 4870.9,
+    "4": 3955.7,
+    "5": 3325.2,
+    "6": 2870.6,
+    "7": 2571.2,
+    "8": 2357.3,
+    "9": 2179.0,
+    "10": 2020.1
+  },
+  "pca_explained_variance": [
+    0.7519,
+    0.1867
+  ],
+  "total_revenue": 8737227.64,
+  "summary": {
+    "Champions": {
+      "Customers": 686,
+      "Recency": 8.0,
+      "Frequency": 10.0,
+      "Monetary": 3715.44,
+      "Revenue": 5593496.43,
+      "Customer_share_%": 15.8,
+      "Revenue_share_%": 64.0
+    },
+    "Loyal Regulars": {
+      "Customers": 1182,
+      "Recency": 52.0,
+      "Frequency": 4.0,
+      "Monetary": 1357.54,
+      "Revenue": 2129199.84,
+      "Customer_share_%": 27.3,
+      "Revenue_share_%": 24.4
+    },
+    "New / Occasional": {
+      "Customers": 820,
+      "Recency": 17.0,
+      "Frequency": 2.0,
+      "Monetary": 467.28,
+      "Revenue": 443648.2,
+      "Customer_share_%": 18.9,
+      "Revenue_share_%": 5.1
+    },
+    "At Risk / Lapsed": {
+      "Customers": 1646,
+      "Recency": 173.0,
+      "Frequency": 1.0,
+      "Monetary": 296.67,
+      "Revenue": 570883.17,
+      "Customer_share_%": 38.0,
+      "Revenue_share_%": 6.5
+    }
+  }
+}

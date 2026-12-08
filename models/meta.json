@@ -1,0 +1,15 @@
+{
+  "cluster_names": {
+    "3": "Champions",
+    "1": "At Risk / Lapsed",
+    "2": "Loyal Regulars",
+    "0": "New / Occasional"
+  },
+  "k": 4,
+  "features": [
+    "Recency",
+    "Frequency",
+    "Monetary"
+  ],
+  "snapshot_date": "2011-12-10"
+}

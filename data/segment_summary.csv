@@ -1,0 +1,5 @@
+Segment,Customers,Recency,Frequency,Monetary,Revenue,Customer_share_%,Revenue_share_%
+Champions,686,8.0,10.0,3715.44,5593496.43,15.8,64.0
+Loyal Regulars,1182,52.0,4.0,1357.54,2129199.84,27.3,24.4
+New / Occasional,820,17.0,2.0,467.28,443648.2,18.9,5.1
+At Risk / Lapsed,1646,173.0,1.0,296.67,570883.17,38.0,6.5
